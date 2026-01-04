@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="ticktack.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Start Screen Overlay -->
+    <div id="start" class="start-screen">
+        <div class="start-content">
+            <h1 class="game-title">Tic-Tac-Toe</h1>
+            <p class="game-subtitle">Classic Game, Modern Style</p>
+            <form id="form" class="player-form">
+                <div class="input-group">
+                    <label for="first">Player 1 (O)</label>
+                    <input name="name1" required id="first" type="text" placeholder="Name" maxlength="10">
+                </div>
+                <div class="input-group">
+                    <label for="second">Player 2 (X)</label>
+                    <input name="name2" required id="second" type="text" placeholder="Name" maxlength="10">
+                </div>
+                <button id="submit" class="btn-start" type="submit">Start Game</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Winner/Draw Popup -->
+    <div id="popup" class="popup hide">
+        <div class="popup-content">
+            <h2 id="winner-message"></h2>
+            <button id="newgame" class="btn-primary">New Game</button>
+        </div>
+    </div>
+
+    <!-- Main Game UI -->
+    <main class="main-container">
+        <header>
+            <h1>TIC-TAC-TOE</h1>
+        </header>
+
+        <div class="scoreboard">
+            <div class="player-card active" id="p1-card">
+                <span class="player-name" id="p1-name">Player 1</span>
+                <span class="player-symbol">O</span>
+                <div class="score" id="score1">0</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="player-card" id="p2-card">
+                <span class="player-name" id="p2-name">Player 2</span>
+                <span class="player-symbol">X</span>
+                <div class="score" id="score2">0</div>
+            </div>
+        </div>
+
+        <div class="turn-indicator" id="turn-indicator">Player 1's Turn</div>
+
+        <div class="game-board">
+            <button class="box" data-index="0"></button>
+            <button class="box" data-index="1"></button>
+            <button class="box" data-index="2"></button>
+            <button class="box" data-index="3"></button>
+            <button class="box" data-index="4"></button>
+            <button class="box" data-index="5"></button>
+            <button class="box" data-index="6"></button>
+            <button class="box" data-index="7"></button>
+            <button class="box" data-index="8"></button>
+        </div>
+
+        <div class="controls">
+            <button class="btn-reset">Reset Board</button>
+            <button class="btn-exit">Exit Game</button>
+        </div>
+        
+        <footer class="footer">
+            Powered by <a href="https://kirtandel.vercel.app/" target="_blank" rel="noopener noreferrer">Kirtankel</a>
+        </footer>
+    </main>
+
+    <script src="start.js"></script>
+    <script src="ticktack.js"></script>
+</body>
+
+</html>
